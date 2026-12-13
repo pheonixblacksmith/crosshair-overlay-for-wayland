@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
 import sys
 
 from PySide6.QtCore import Property, QSettings, Signal, QObject, QByteArray, QUrl, Qt
