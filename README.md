@@ -1,18 +1,30 @@
-# Crosshair Overlay
+# Crosshair Overlay for Wayland
 
 A configurable crosshair overlay for KDE Plasma on Wayland.
 
-## Tested environment
+## Build and install with Flatpak
 
-- Fedora KDE on Wayland
-- PySide6 6.12.1
-- LayerShellQt 6.8.4
+Requirements: Flatpak, `flatpak-builder`, and a configured Flathub remote.
 
-## Run
+From the project directory, run:
 
-From this folder, run: `python3 crosshair_app.py`
+    flatpak-builder --user --install-deps-from=flathub --force-clean \
+      ../crosshair-overlay-build \
+      io.github.pheonixblacksmith.CrosshairOverlay.yml
 
-The app also needs PySide6 and the KDE LayerShell QML components available on the system. Flatpak packaging and compatibility are still being worked on.
+Launch the app with:
+
+    flatpak run --user io.github.pheonixblacksmith.CrosshairOverlay
+
+The manifest builds LayerShellQt and packages the app. The first build may take a while.
+
+## Native run
+
+To run the Python app directly, the system needs PySide6 and KDE LayerShell QML components compatible with its Qt version:
+
+    python3 crosshair_app.py
+
+## Notes
 
 Overlay behavior may vary by game and desktop setup. Check a game's rules before using an overlay with it.
 
