@@ -1,6 +1,6 @@
 # Crosshair Overlay for Wayland
 
-A configurable crosshair overlay for KDE Plasma on Wayland.
+A configurable crosshair overlay for KDE Plasma on Wayland. Hooks to Wayland compositor via QT. This allow it to run foreground of almost all Xwayland/wayland run apps. I made this to run above steam as that uses priority compositing and I could not get any crosshair apps to run otherwise. 
 
 ## Build and install with Flatpak
 
