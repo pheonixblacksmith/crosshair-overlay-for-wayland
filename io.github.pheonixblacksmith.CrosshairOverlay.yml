@@ -1,0 +1,35 @@
+id: io.github.pheonixblacksmith.CrosshairOverlay
+runtime: org.kde.Platform
+runtime-version: '6.11'
+sdk: org.kde.Sdk
+base: io.qt.PySide.BaseApp
+base-version: '6.11'
+command: crosshair-overlay
+
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+
+cleanup-commands:
+  - /app/cleanup-BaseApp.sh
+
+modules:
+  - name: layer-shell-qt
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DBUILD_TESTING=OFF
+    sources:
+      - type: git
+        url: https://invent.kde.org/plasma/layer-shell-qt.git
+        commit: 034a61bc3d1dce51906803eeaa8752abff4c297c
+
+  - name: crosshair-overlay
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 crosshair-overlay /app/bin/crosshair-overlay
+      - install -Dm644 crosshair_app.py /app/share/crosshair-overlay/crosshair_app.py
+      - install -Dm644 io.github.pheonixblacksmith.CrosshairOverlay.desktop /app/share/applications/io.github.pheonixblacksmith.CrosshairOverlay.desktop
+    sources:
+      - type: dir
+        path: .

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 /app/share/crosshair-overlay/crosshair_app.py "$@"
