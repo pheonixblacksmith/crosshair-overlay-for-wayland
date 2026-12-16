@@ -31,3 +31,19 @@ Overlay behavior may vary by game and desktop setup. Check a game's rules before
 ## License
 
 Licensed under the GNU General Public License, version 3 or any later version. See [LICENSE](LICENSE).
+
+## Screenshots
+
+![Crosshair Overlay screenshot 1](screenshots/Screenshot_20261216_182655.png)
+
+![Crosshair Overlay screenshot 2](screenshots/Screenshot_20261216_182728.png)
+
+![Crosshair Overlay screenshot 3](screenshots/Screenshot_20261216_182747.png)
+
+![Crosshair Overlay screenshot 4](screenshots/Screenshot_20261216_182822.png)
+
+![Crosshair Overlay screenshot 5](screenshots/Screenshot_20261216_182827.png)
+
+![Crosshair Overlay screenshot 6](screenshots/Screenshot_20261216_182837.png)
+
+![Crosshair Overlay screenshot 7](screenshots/Screenshot_20261216_182846.png)
